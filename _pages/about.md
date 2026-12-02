@@ -21,12 +21,13 @@ I am a master’s student in Software Engineering at [Zhejiang University](https
 
 My research focuses on **LLM post-training, reliable agents, and AI safety**. I am particularly interested in enhancing the reasoning and agentic capabilities of large language models through post-training and reinforcement learning, while improving their safety and reliability in real-world applications.
 
-I have **six first-author papers** accepted at NeurIPS, ICLR, AAAI, WWW, ACL, and EMNLP. During my master’s studies, I have also had the opportunity to collaborate with researchers from industry, including **Taobao & Tmall Group of Alibaba** and **OPPO Research Institute**.
+I have **seven first-author papers** accepted at NeurIPS, ICLR, AAAI, WWW, ACL, and EMNLP. During my master’s studies, I have also had the opportunity to collaborate with researchers from industry, including **Taobao & Tmall Group of Alibaba** and **OPPO Research Institute**.
 
 **I am currently open to opportunities in LLM algorithm engineering.** Feel free to [get in touch](mailto:xunaen@zju.edu.cn).
 
 
 # 🔥 News
+- *2026.12*: &nbsp; 🎉 One paper was accepted by [AAAI 2027]([https://nips.cc/](https://aaai.org/conference/aaai/aaai-27/)).
 - *2026.09*: &nbsp; 🎉 One paper was accepted by [NeurIPS 2026](https://nips.cc/).
 - *2026.04*: &nbsp; 🎉 One paper was accepted by [ACL 2026](https://2026.aclweb.org/).
 - *2026.01*: &nbsp; 🎉 One paper was accepted by [ICLR 2026](https://iclr.cc/).
@@ -50,6 +51,7 @@ I have **six first-author papers** accepted at NeurIPS, ICLR, AAAI, WWW, ACL, an
 </div>
 </div>
 
+- ``AAAI 2027`` [MemForage: Learning to Forage in Structured Memory via Reinforcement Learning](https://arxiv.org/abs/), **Naen Xu**, Wanqing Cui, Yibo Hu, Shixin Hong, Hengyu An, Meiguang Jin, Junfeng Ma, Chunyi Zhou, Yuyuan Li, Tianyu Du, **AAAI 2027**. [[Code](https://github.com/bluedream02/MemForage)] [CCF A]
 - ``NeurIPS 2026`` [StateTree: Enhancing Long-term Dialogue Reasoning via Reinforcement Learning](https://arxiv.org/abs/2609.38809), **Naen Xu**\*, Wanqing Cui\*, Yibo Hu, Shixin Hong, Hengyu An, Meiguang Jin, Junfeng Ma, Tianyu Du, **NeurIPS 2026**. [[Code](https://github.com/bluedream02/StateTree)] [CCF A]
 - ``ICLR 2026`` [When Agents “Misremember” Collectively: Exploring the Mandela Effect in LLM-based Multi-Agent Systems](https://openreview.net/forum?id=yIoMqDes7O), **Naen Xu**, Hengyu An, Shuo Shi, Jinghuai Zhang, Chunyi Zhou, Changjiang Li, Tianyu Du, Zhihui Fu, Jun Wang, Shouling Ji, **ICLR 2026**. [[Code](https://github.com/bluedream02/Mandela-Effect)] [CCF A]
 - ``WWW 2026`` [FraudShield: Knowledge Graph Empowered Defense for LLMs against Fraud Attacks](https://arxiv.org/abs/2601.22485), **Naen Xu**\*, Jinghuai Zhang\*, Ping He, Chunyi Zhou, Jun Wang, Zhihui Fu, Tianyu Du, Zhaoxiang Wang, Shouling Ji, **WWW 2026**. [[Code](https://github.com/bluedream02/FraudShield)] [CCF A]
